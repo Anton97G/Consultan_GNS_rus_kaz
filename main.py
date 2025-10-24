@@ -115,7 +115,7 @@ def main():
     print(Fore.CYAN + welcome_message)
     while True:
         try:
-            user_q = input(Fore.YELLOW + "\n🧑‍💻 Вы: ").strip()
+            user_q = input(Fore.YELLOW + f"\n🧑‍💻 {you}: ").strip()
         except (EOFError, KeyboardInterrupt):
             print(Fore.GREEN + f"\n {bye_message}"); break
         if not user_q:
